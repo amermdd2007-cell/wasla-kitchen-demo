@@ -283,7 +283,7 @@ dialog img{width:100%;height:min(66dvh,640px);object-fit:cover}
 {const go=()=>document.documentElement.classList.add('ready'),h=document.querySelector('.hero__pic img');
  h.complete?go():(h.onload=h.onerror=go,setTimeout(go,3000))}
 /* رقم البزنس هون: صيغة دولية بدون + أو أصفار، مثلاً 9627XXXXXXXX */
-const PHONE='', $=s=>document.querySelector(s);
+const PHONE='962789821025', $=s=>document.querySelector(s);
 const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const img=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format`;
 
